@@ -93,17 +93,17 @@ curl --location --request POST 'http://cmm-algo-jogg-backend-srv-dev.cds8.cn/ope
 ```
 
 ### 获取 api_key
-![img.png](img.png)
-![img_1.png](img_1.png)
+![](images/img.png)
+![](images/img_1.png)
 ### 获取 template_id
-![img_4.png](img_4.png)
+![](images/img_4.png)
 ### 选择模板中的待替换元素定义变量名称
 选择图片进行替换
-![img_3.png](img_3.png)
+![](images/img_3.png)
 选择文本进行替换
-![img_5.png](img_5.png)
+![](images/img_5.png)
 选择视频进行替换
-![img_6.png](img_6.png)
+![](images/img_6.png)
 
 
 
